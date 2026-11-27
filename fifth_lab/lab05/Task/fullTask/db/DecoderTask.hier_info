@@ -1,0 +1,28 @@
+|DecoderTask
+HEX0_A <= decoder:inst.A
+C1 => decoder:inst.C1
+C0 => decoder:inst.C0
+HEX0_B <= decoder:inst.B
+HEX0_C <= decoder:inst.C
+HEX0_D <= decoder:inst.D
+HEX0_E <= decoder:inst.E
+HEX0_F <= decoder:inst.F
+HEX0_G <= decoder:inst.G
+
+
+|DecoderTask|decoder:inst
+C1 => A.IN0
+C1 => A.IN0
+C1 => B.IN0
+C0 => A.IN1
+C0 => A.IN1
+C0 => B.IN1
+A <= A.DB_MAX_OUTPUT_PORT_TYPE
+B <= B.DB_MAX_OUTPUT_PORT_TYPE
+C <= B.DB_MAX_OUTPUT_PORT_TYPE
+D <= D.DB_MAX_OUTPUT_PORT_TYPE
+E <= D.DB_MAX_OUTPUT_PORT_TYPE
+F <= A.DB_MAX_OUTPUT_PORT_TYPE
+G <= D.DB_MAX_OUTPUT_PORT_TYPE
+
+

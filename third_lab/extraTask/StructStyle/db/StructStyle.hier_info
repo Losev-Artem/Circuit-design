@@ -1,0 +1,29 @@
+|StructStyle
+F_SOP << WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+F_POS << WideAnd3.DB_MAX_OUTPUT_PORT_TYPE
+A => WideOr1.IN0
+A => WideAnd0.IN0
+A => WideAnd1.IN0
+A => WideAnd2.IN0
+A => WideOr2.IN0
+A => WideOr3.IN0
+A => WideOr4.IN0
+A => WideOr5.IN0
+B => WideAnd1.IN1
+B => WideAnd2.IN1
+B => WideOr1.IN1
+B => WideOr2.IN1
+B => WideOr3.IN1
+B => WideAnd0.IN1
+B => WideOr4.IN1
+B => WideOr5.IN1
+C => WideAnd2.IN2
+C => WideOr2.IN2
+C => WideOr4.IN2
+C => WideAnd0.IN2
+C => WideAnd1.IN2
+C => WideOr1.IN2
+C => WideOr3.IN2
+C => WideOr5.IN2
+
+

@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Quartus_projects\fifth_lab\lab05\Task\fullTask\simulation\qsim
+vDecoderTask
+Z1 !s100 zTFi>2az;g7eaSihFjhQj3
+Z2 I30Q<^RiWiS?d<=4:zbEM>3
+Z3 VZfEMMnf323mCTO3l^SDHK3
+Z4 dC:\Quartus_projects\fifth_lab\lab05\Task\fullTask\simulation\qsim
+Z5 w1795444376
+Z6 8DecoderTask.vo
+Z7 FDecoderTask.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|DecoderTask.vo|
+Z10 o-work work -O0
+Z11 n@decoder@task
+!i10b 1
+!s85 0
+Z12 !s108 1795444378.154000
+Z13 !s107 DecoderTask.vo|
+!s101 -O0
+vDecoderTask_vlg_check_tst
+!i10b 1
+Z14 !s100 9f6>_d>kGAhKbSd4K]SR^3
+Z15 I4m?Om]0TS6F_5L1H8OC=E2
+Z16 V^kP7dZbddagNz;cScCzUh0
+R4
+Z17 w1795444375
+Z18 8Waveform.vwf.vt
+Z19 FWaveform.vwf.vt
+L0 59
+R8
+r1
+!s85 0
+31
+Z20 !s108 1795444378.234000
+Z21 !s107 Waveform.vwf.vt|
+Z22 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R10
+Z23 n@decoder@task_vlg_check_tst
+vDecoderTask_vlg_sample_tst
+!i10b 1
+Z24 !s100 TBG5K8`QSbJgTcLX[UV]H0
+Z25 IS30hHLN04`HCXGllCDn4;3
+Z26 VRS7G=DQ]o;_UomfzfKcTm1
+R4
+R17
+R18
+R19
+L0 29
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z27 n@decoder@task_vlg_sample_tst
+vDecoderTask_vlg_vec_tst
+!i10b 1
+Z28 !s100 94AbC`?72Z<`?dogzC?;z0
+Z29 I9MeWEQiiPYDQ=zf9l50Gk2
+Z30 VQS1?PVTm=cV9]PPYzg<aQ2
+R4
+R17
+R18
+R19
+Z31 L0 316
+R8
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R10
+Z32 n@decoder@task_vlg_vec_tst

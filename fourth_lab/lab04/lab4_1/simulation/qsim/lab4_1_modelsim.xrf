@@ -1,0 +1,10 @@
+vendor_name = ModelSim
+source_file = 1, C:/Quartus_projects/Fourth_labs/lab04/lab4_1/lab4_1.v
+source_file = 1, C:/Quartus_projects/Fourth_labs/lab04/lab4_1/Waveform.vwf
+source_file = 1, C:/Quartus_projects/Fourth_labs/lab04/lab4_1/db/lab4_1.cbx.xml
+design_name = lab4_1
+instance = comp, \f~output , f~output, lab4_1, 1
+instance = comp, \x2~input , x2~input, lab4_1, 1
+instance = comp, \x1~input , x1~input, lab4_1, 1
+instance = comp, \x3~input , x3~input, lab4_1, 1
+instance = comp, \WideOr0~0 , WideOr0~0, lab4_1, 1

@@ -1,0 +1,10 @@
+vendor_name = ModelSim
+source_file = 1, C:/Quartus_projects/Fourth_labs/lab04/tasks/tasks.bdf
+source_file = 1, C:/Quartus_projects/Fourth_labs/lab04/tasks/Waveform.vwf
+source_file = 1, C:/Quartus_projects/Fourth_labs/lab04/tasks/db/tasks.cbx.xml
+design_name = tasks
+instance = comp, \f~output , f~output, tasks, 1
+instance = comp, \x1~input , x1~input, tasks, 1
+instance = comp, \x2~input , x2~input, tasks, 1
+instance = comp, \x3~input , x3~input, tasks, 1
+instance = comp, \inst4~0 , inst4~0, tasks, 1

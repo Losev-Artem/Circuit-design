@@ -1,0 +1,17 @@
+|lab3_0
+Alarm <= inst.DB_MAX_OUTPUT_PORT_TYPE
+Cabbage => inst4.IN0
+Cabbage => NC.IN0
+Cabbage => inst6.IN0
+Cabbage => inst5.IN0
+Goat => NG.IN0
+Goat => inst3.IN1
+Goat => inst7.IN2
+Goat => inst6.IN2
+Goat => inst5.IN1
+Wolf => inst4.IN2
+Wolf => inst3.IN0
+Wolf => NW.IN0
+Wolf => inst6.IN1
+
+

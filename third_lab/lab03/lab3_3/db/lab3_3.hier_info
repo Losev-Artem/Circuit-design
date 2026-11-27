@@ -1,0 +1,16 @@
+|lab3_3
+A <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+F => WideAnd0.IN0
+F => WideAnd1.IN0
+F => WideAnd2.IN0
+C => WideAnd1.IN1
+C => WideAnd2.IN1
+C => WideAnd0.IN1
+G => WideAnd0.IN2
+G => WideAnd1.IN2
+G => WideAnd2.IN2
+W => WideAnd0.IN3
+W => WideAnd2.IN3
+W => WideAnd1.IN3
+
+

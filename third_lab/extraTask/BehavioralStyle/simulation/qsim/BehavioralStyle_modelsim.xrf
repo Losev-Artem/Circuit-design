@@ -1,0 +1,11 @@
+vendor_name = ModelSim
+source_file = 1, C:/Quartus_projects/third_lab2/extraTask/BehavioralStyle/BehavioralStyle.v
+source_file = 1, C:/Quartus_projects/third_lab2/extraTask/BehavioralStyle/Waveform.vwf
+source_file = 1, C:/Quartus_projects/third_lab2/extraTask/BehavioralStyle/db/BehavioralStyle.cbx.xml
+design_name = BehavioralStyle
+instance = comp, \F_POS~output , F_POS~output, BehavioralStyle, 1
+instance = comp, \F_SOP~output , F_SOP~output, BehavioralStyle, 1
+instance = comp, \C~input , C~input, BehavioralStyle, 1
+instance = comp, \B~input , B~input, BehavioralStyle, 1
+instance = comp, \A~input , A~input, BehavioralStyle, 1
+instance = comp, \F_POS~0 , F_POS~0, BehavioralStyle, 1

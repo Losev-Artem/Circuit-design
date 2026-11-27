@@ -1,0 +1,10 @@
+vendor_name = ModelSim
+source_file = 1, C:/Quartus_projects/second_lab/second_lab.bdf
+source_file = 1, C:/Quartus_projects/second_lab/Waveform.vwf
+source_file = 1, C:/Quartus_projects/second_lab/db/second_lab.cbx.xml
+design_name = second_lab
+instance = comp, \F~output , F~output, second_lab, 1
+instance = comp, \c~input , c~input, second_lab, 1
+instance = comp, \a~input , a~input, second_lab, 1
+instance = comp, \b~input , b~input, second_lab, 1
+instance = comp, \inst~0 , inst~0, second_lab, 1

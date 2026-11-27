@@ -1,0 +1,9 @@
+vendor_name = ModelSim
+source_file = 1, C:/Quartus_projects/third_lab2/extraTask/Pos/Pos.bdf
+source_file = 1, C:/Quartus_projects/third_lab2/extraTask/Pos/db/Pos.cbx.xml
+design_name = Pos
+instance = comp, \F~output\, F~output, Pos, 1
+instance = comp, \b~input\, b~input, Pos, 1
+instance = comp, \a~input\, a~input, Pos, 1
+instance = comp, \c~input\, c~input, Pos, 1
+instance = comp, \inst8~0\, inst8~0, Pos, 1

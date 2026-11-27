@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Quartus_projects\third_lab2\extraTask\BehavioralStyle\simulation\qsim
+vBehavioralStyle
+Z1 IG`ZXK2T`RTOKghADE6aTd3
+Z2 V620GRnhWF6?7mm[1ISKW03
+Z3 dC:\Quartus_projects\third_lab2\extraTask\BehavioralStyle\simulation\qsim
+Z4 w1794728891
+Z5 8BehavioralStyle.vo
+Z6 FBehavioralStyle.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 n@behavioral@style
+!i10b 1
+Z10 !s100 ?^a^B6LKF^U[R]aLGV``90
+!s85 0
+Z11 !s108 1794728892.404000
+Z12 !s107 BehavioralStyle.vo|
+Z13 !s90 -work|work|BehavioralStyle.vo|
+!s101 -O0
+vBehavioralStyle_vlg_check_tst
+!i10b 1
+!s100 W9c2de51FF?[857:Fid]R1
+IaJ`1fUb@?QA<n7W4`cMMP2
+VgTNWNEOGJa:gZi^5QF_Uf0
+R3
+R4
+Z14 8Waveform.vwf.vt
+Z15 FWaveform.vwf.vt
+L0 61
+R7
+r1
+!s85 0
+31
+Z16 !s108 1794728892.449000
+Z17 !s107 Waveform.vwf.vt|
+Z18 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R8
+n@behavioral@style_vlg_check_tst
+vBehavioralStyle_vlg_sample_tst
+!i10b 1
+!s100 N5QG9T3?nbzmn9X@50I@J2
+IC4maLz_M78_XU`b3ek0;70
+Vi^=5@ai1SdjWUoTQ3bkeU2
+R3
+R4
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+n@behavioral@style_vlg_sample_tst
+vBehavioralStyle_vlg_vec_tst
+!i10b 1
+!s100 H:VnM7m?lHQMVCbd8jEfm3
+IQ?2LZ;OJj<GFSXfUZ6^n70
+VOgN]>kKiIhH5hc^0cR[g`1
+R3
+R4
+R14
+R15
+L0 183
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+n@behavioral@style_vlg_vec_tst

@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Quartus_projects\third_lab2\extraTask\main\simulation\qsim
+vmain
+Z1 I`[?c9<0PSR_glYN7JJS_D1
+Z2 Vkbc`?Ce=iI<GfTYm?CFR63
+Z3 dC:\Quartus_projects\third_lab2\extraTask\main\simulation\qsim
+Z4 w1794728272
+Z5 8main.vo
+Z6 Fmain.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|main.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 nmJQ6fU[5n_@UQZ`B:GM70
+!s85 0
+Z11 !s108 1794728272.530000
+Z12 !s107 main.vo|
+!s101 -O0
+vmain_vlg_check_tst
+!i10b 1
+Z13 !s100 R:9V;n7B>n_ZKhfljCg>i0
+Z14 I5D5R0lz6i[81;o6LF8dNA3
+Z15 VF3LPN<IZknTP8n4UDF[Bm3
+R3
+Z16 w1794728271
+Z17 8Waveform.vwf.vt
+Z18 FWaveform.vwf.vt
+L0 61
+R7
+r1
+!s85 0
+31
+Z19 !s108 1794728272.573000
+Z20 !s107 Waveform.vwf.vt|
+Z21 !s90 -work|work|Waveform.vwf.vt|
+!s101 -O0
+R9
+vmain_vlg_sample_tst
+!i10b 1
+Z22 !s100 ?S?@KaRS3SA3mSFnB]K@z0
+Z23 IKRldEoV:6C7?8C4<gCBnE2
+Z24 VnOP<X_2PK9aBZ@NBbz=Ba0
+R3
+R16
+R17
+R18
+L0 29
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
+vmain_vlg_vec_tst
+!i10b 1
+Z25 !s100 9KfabL]z>YXnaiFz6ZJ7n2
+Z26 I0YT6^LnoGGTcBi3ZodPEj1
+Z27 VHZma`Q?n[z_A]1=F?<UDB3
+R3
+R16
+R17
+R18
+Z28 L0 156
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
